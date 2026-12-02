@@ -1,0 +1,26 @@
+## Pages
+- [- Dzikwa Trust](/sponsor-application/confirmation): No description available
+- [- Dzikwa Trust News](/news/:newsSlug): No description available
+- [Admin Login - Dzikwa Trust](/login): No description available
+- [Backup Management System - Admin](/admin/backups): No description available
+- [Backup Portal - Dzikwa Trust](/backup-portal): No description available
+- [Banking Details | Dzikwa Trust](/banking-details): Official banking details, EcoCash, and QR code for Dzikwa Trust Fund donations and payments.
+- [Children Management - Admin](/admin/sponsor-a-child): No description available
+- [Contact Us - Dzikwa Trust | Get in Touch](/contact): Contact Dzikwa Trust for inquiries about our programs, volunteer opportunities, or donations. Located in Harare, Zimbabwe. Multiple ways to reach us.
+- [Donate - Dzikwa Trust | Support Our Mission](/donate): Your donation empowers communities in Zimbabwe through education, wellbeing, and sustainable development. Make a one-time or monthly contribution today.
+- [Downloads - Dzikwa Trust](/annual-reports): Access and download annual reports, financial statements, and other official documents from Dzikwa Trust.
+- [Downloads & Resources | Dzikwa Trust](/downloads): Access and download public resources, annual reports, and guides from Dzikwa Trust.
+- [Dzikwa Trust - Empowering Communities Through Education & Development](/): Join Dzikwa Trust in transforming lives through education, wellbeing programs, and sustainable development. Over 15 years of community impact in Zimbabwe.
+- [Finland MFA Project Details - Dzikwa Trust](/project/finland-mfa): Details on the
+- [Gallery - Dzikwa Trust](/gallery): No description available
+- [In-Kind Donations - Dzikwa Trust](/in-kind-donation): Support Dzikwa Trust by donating goods and materials. Your in-kind contributions directly help our programs and the communities we serve.
+- [News & Updates - Dzikwa Trust](/news): Stay up-to-date with the latest news, events, and stories from Dzikwa Trust and our community.
+- [OAK Foundation Case Study - Dzikwa Trust](/case-study/oak-foundation): An in-depth look at the OAK Foundation partnership and its impact on transforming child protection systems in Ward 39.
+- [Our Programs - Dzikwa Trust](/programs): Explore Dzikwa Trust
+- [Paynow Checkout - Dzikwa Trust](/paynow-checkout): Complete your secure donation via Paynow.
+- [Programs CMS - Dzikwa Admin](/admin/programs-cms): No description available
+- [Sponsor  - Dzikwa Trust](/sponsor-a-child/:id): No description available
+- [Sponsor a Child - Dzikwa Trust](/sponsor-a-child): Change a life today by sponsoring a child. Browse our list of children waiting for your support.
+- [Sponsor a Child - Dzikwa Trust](/sponsorchild): Change a life today by sponsoring a child
+- [Sponsor a Child - Dzikwa Trust](/sponsor): Change a life by sponsoring a child
+- [Submissions - Dzikwa Trust Admin](/admin/subscribers): No description available

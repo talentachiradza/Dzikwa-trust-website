@@ -1,0 +1,49 @@
+:root {
+  --card-padding: 24px;
+  --title-margin-bottom: 16px;
+  --title-description-gap: 14px;
+  --icon-title-gap: 18px;
+}
+
+/* Container spacing */
+.card-container {
+  padding: var(--card-padding);
+}
+
+/* Title spacing */
+.card-title {
+  margin-bottom: var(--title-margin-bottom);
+}
+
+/* Description spacing - ensures consistent gap from title */
+.card-description {
+  margin-top: var(--title-description-gap);
+}
+
+/* Icon wrapper spacing */
+.card-icon-wrapper {
+  display: flex;
+  gap: var(--icon-title-gap);
+}
+
+/* For vertical icon layouts */
+.card-icon-wrapper-vertical {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--icon-title-gap);
+  margin-bottom: var(--icon-title-gap);
+}
+
+/* For horizontal icon layouts */
+.card-icon-wrapper-horizontal {
+  display: flex;
+  align-items: center;
+  gap: var(--icon-title-gap);
+  margin-bottom: var(--title-margin-bottom);
+}
+
+/* Utility to ensure text content spacing */
+.card-text-spacing > * + * {
+  margin-top: var(--title-description-gap);
+}
